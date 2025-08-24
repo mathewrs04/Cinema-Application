@@ -1,0 +1,285 @@
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.SuggestedBindingRedirects.cache
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csprojAssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.dll
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\MySql.Data.dll
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.pdb
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.SuggestedBindingRedirects.cache
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CopyComplete
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+C:\Data(D)\KULIAH =)\SEMESTER 3\TUGAS TUGAS\DATABASE\VS Project\PROJECT UAS\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\Database\Project\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+D:\Database\Project\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\Database\Project\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\MySql.Data.dll
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csprojAssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormProfileKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarCInema.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarGenre.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahAKtor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahCinema.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahGenre.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahAktor.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarAktor.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarCInema.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarGenre.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKelompok.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKonsumen.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarPegawai.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormProfileKonsumen.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahAktor.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahCinema.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahGenre.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKelompok.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahPegawai.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahAktor.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.dll
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\MySql.Data.dll
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.pdb
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarCInema.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarGenre.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormProfileKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahCinema.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahGenre.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.DaftarPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarCInema.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarGenre.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormJenisStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormProfileKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahCinema.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahGenre.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahJenisStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\MySql.Data.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\MySql.Data.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarCInema.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarGenre.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormJenisStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormProfileKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahCinema.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahGenre.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahJenisStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahAktor.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahStudio.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormGantiPassword.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarFilm.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahFilm.resources
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahFilm.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.dll
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\MySql.Data.dll
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.pdb
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarAktor.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarCInema.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarFilm.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarGenre.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKelompok.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKonsumen.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarPegawai.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarStudio.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormGantiPassword.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormJenisStudio.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormProfileKonsumen.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahAktor.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahCinema.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahFilm.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahGenre.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahJenisStudio.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKelompok.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKonsumen.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahPegawai.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahStudio.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahAktor.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahFilm.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahKonsumen.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahStudio.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+D:\Database\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe.config
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\MySql.Data.dll
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarAktor.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarCInema.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarFilm.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarGenre.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormDaftarStudio.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormGantiPassword.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormJenisStudio.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormLogin.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormProfileKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormRegistrasi.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahAktor.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahCinema.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahFilm.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahGenre.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahJenisStudio.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKelompok.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahPegawai.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormTambahStudio.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahAktor.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahFilm.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahKonsumen.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUbahStudio.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormUtama.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.Properties.Resources.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.GenerateResource.cache
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormPemesananTiket.resources
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.FormPenjadwalanPemutaranFilm.resources
+D:\Database\celikoor_Ajojing Final\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.csproj.AssemblyReference.cache
+D:\Database\celikoor_Ajojing Final\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.exe
+D:\Database\celikoor_Ajojing Final\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_AJOJING\obj\Debug\Celikoor_AJOJING.pdb

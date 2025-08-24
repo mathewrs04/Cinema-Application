@@ -1,0 +1,854 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarcinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarcinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftaraktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftaraktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|d:\\database\\celikoor_ajojing final\\celikoor_ajojing\\celikoor_ajojing\\celikoor_lib\\genrefilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\genrefilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\filmstudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\filmstudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\cinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\cinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formprofilekonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formprofilekonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formprofilekonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formprofilekonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahaktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahaktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formutama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formutama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formutama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formutama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\konsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\konsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formregistrasi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formregistrasi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formregistrasi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formregistrasi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\sesifilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\sesifilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\studio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\studio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\pegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\pegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\jadwalfilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\jadwalfilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\kelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\kelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\aktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\aktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarfilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarfilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\jenisstudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\jenisstudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahkonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahkonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahkonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahkonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_lib\\invoices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38085E05-B7E5-4019-A64E-DE43412CAB6E}|Celikoor_LIB\\Celikoor_LIB.csproj|solutionrelative:celikoor_lib\\invoices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formpemesanantiket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formpemesanantiket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarstudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarstudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarstudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarstudio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftaraktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftaraktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarkelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarkelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarkonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarkonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftargenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftargenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahgenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahgenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahgenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahgenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahcinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahcinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahcinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahcinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahaktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahaktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formubahaktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formubahaktor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarpegawai.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarpegawai.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahpegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahpegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarpegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarpegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarpegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarpegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahpegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahpegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarkonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarkonsumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarkelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarkelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formdaftarcinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formdaftarcinema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahkelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahkelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\celikoor_ajojing\\formtambahkelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E80DEBBD-C871-4C0E-8B59-2FC69EB25F16}|Celikoor_AJOJING\\Celikoor_AJOJING.csproj|solutionrelative:celikoor_ajojing\\formtambahkelompok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Koneksi.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Koneksi.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Koneksi.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Koneksi.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Koneksi.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAvwDcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormTambahAktor.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahAktor.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahAktor.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahAktor.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormTambahAktor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cinema.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Cinema.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Cinema.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Cinema.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Cinema.cs",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAYwBQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FilmStudio.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\FilmStudio.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\FilmStudio.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\FilmStudio.cs",
+              "RelativeToolTip": "Celikoor_LIB\\FilmStudio.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAmwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T10:40:58.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenreFilm.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\GenreFilm.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\GenreFilm.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\GenreFilm.cs",
+              "RelativeToolTip": "Celikoor_LIB\\GenreFilm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T05:27:23.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormDaftarAktor.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarAktor.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarAktor.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarAktor.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarAktor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.946Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormDaftarCInema.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarCInema.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarCInema.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarCInema.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarCInema.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:11.009Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormLogin.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormLogin.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormLogin.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormLogin.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAjwCIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-19T07:18:08.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormLogin.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormLogin.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormLogin.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:11.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormProfileKonsumen.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormProfileKonsumen.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormProfileKonsumen.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormProfileKonsumen.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormProfileKonsumen.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAA/wH0AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-29T09:30:27.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\Program.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\Program.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\Program.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:11.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormUtama.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormUtama.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormUtama.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormUtama.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormUtama.cs",
+              "ViewState": "AQIAAOEAAAAAAAAAAAAuwBsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormProfileKonsumen.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormProfileKonsumen.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormProfileKonsumen.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormProfileKonsumen.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormProfileKonsumen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormUtama.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormUtama.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormUtama.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormUtama.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormUtama.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Kelompok.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Kelompok.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Kelompok.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Kelompok.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Kelompok.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAgwEEAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Konsumen.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Konsumen.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Konsumen.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Konsumen.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Konsumen.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADQAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormRegistrasi.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormRegistrasi.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormRegistrasi.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormRegistrasi.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormRegistrasi.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAEwDAAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormRegistrasi.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormRegistrasi.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormRegistrasi.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormRegistrasi.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormRegistrasi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:11.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Pegawai.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Pegawai.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Pegawai.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Pegawai.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Pegawai.cs",
+              "ViewState": "AQIAAFIAAAAAAAAAAAAAAEMAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Film.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Film.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Film.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Film.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Film.cs",
+              "ViewState": "AQIAAG8AAAAAAAAAAIAzwF0AAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JadwalFilm.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\JadwalFilm.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\JadwalFilm.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\JadwalFilm.cs",
+              "RelativeToolTip": "Celikoor_LIB\\JadwalFilm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SesiFilm.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\SesiFilm.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\SesiFilm.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\SesiFilm.cs",
+              "RelativeToolTip": "Celikoor_LIB\\SesiFilm.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAgwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T06:44:36.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Aktor.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Aktor.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Aktor.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Aktor.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Aktor.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAYwEQAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormDaftarFilm.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarFilm.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarFilm.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarFilm.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarFilm.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAmwGcAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T05:43:04.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Studio.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Studio.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Studio.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Studio.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Studio.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAAACwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormTambahKonsumen.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKonsumen.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahKonsumen.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKonsumen.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormTambahKonsumen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T11:29:25.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "JenisStudio.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\JenisStudio.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\JenisStudio.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\JenisStudio.cs",
+              "RelativeToolTip": "Celikoor_LIB\\JenisStudio.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAAB4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormTambahKonsumen.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKonsumen.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahKonsumen.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKonsumen.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormTambahKonsumen.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAawCoAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T11:29:30.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Invoices.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Invoices.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Invoices.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Invoices.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Invoices.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAwCIAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Genre.cs",
+              "RelativeDocumentMoniker": "Celikoor_LIB\\Genre.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_LIB\\Genre.cs",
+              "RelativeToolTip": "Celikoor_LIB\\Genre.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAAwAsAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormPemesananTiket.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormPemesananTiket.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormPemesananTiket.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormPemesananTiket.cs [Design]",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormPemesananTiket.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-19T07:18:40.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FormDaftarKelompok.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKelompok.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarKelompok.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKelompok.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKelompok.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FormDaftarKonsumen.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKonsumen.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarKonsumen.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKonsumen.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKonsumen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormDaftarStudio.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarStudio.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarStudio.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarStudio.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarStudio.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAF0AAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:09.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FormDaftarStudio.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarStudio.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarStudio.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing4\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarStudio.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\celikoor_Ajojing4\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarStudio.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FormDaftarAktor.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarAktor.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarAktor.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarAktor.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarAktor.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAApwDAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FormDaftarGenre.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarGenre.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarGenre.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarGenre.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarGenre.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FormTambahGenre.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahGenre.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahGenre.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahGenre.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahGenre.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FormTambahAktor.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahAktor.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahAktor.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahAktor.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormTambahAktor.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAkwB0AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:10.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FormTambahCinema.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahCinema.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahCinema.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahCinema.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormTambahCinema.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAA9wBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FormTambahGenre.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahGenre.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahGenre.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahGenre.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormTambahGenre.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAkwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FormUbahAktor.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormUbahAktor.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormUbahAktor.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormUbahAktor.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormUbahAktor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FormTambahCinema.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahCinema.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahCinema.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahCinema.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahCinema.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:10.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FormDaftarPegawai.Designer.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarPegawai.Designer.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarPegawai.Designer.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarPegawai.Designer.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarPegawai.Designer.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAApwCsAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-01-19T01:24:10.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FormTambahPegawai.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahPegawai.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahPegawai.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahPegawai.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormTambahPegawai.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAApwDUAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:11.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FormDaftarPegawai.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarPegawai.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarPegawai.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarPegawai.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarPegawai.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:11.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FormDaftarPegawai.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarPegawai.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarPegawai.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarPegawai.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarPegawai.cs",
+              "ViewState": "AQIAAH0AAAAAAAAAAAAgwIoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:11.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FormTambahPegawai.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahPegawai.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahPegawai.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahPegawai.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahPegawai.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:11.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "FormDaftarKonsumen.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKonsumen.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarKonsumen.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKonsumen.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarKonsumen.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAwwGYAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:11.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "FormDaftarKelompok.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKelompok.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarKelompok.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarKelompok.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarKelompok.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAkwBgAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:11.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "FormDaftarCInema.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarCInema.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormDaftarCInema.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormDaftarCInema.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormDaftarCInema.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAgwGEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-19T01:24:11.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "FormTambahKelompok.cs",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKelompok.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahKelompok.cs",
+              "ToolTip": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKelompok.cs",
+              "RelativeToolTip": "Celikoor_AJOJING\\FormTambahKelompok.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAA7wBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:11.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "FormTambahKelompok.cs [Design]",
+              "DocumentMoniker": "D:\\Database\\celikoor_Ajojing Final\\celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKelompok.cs",
+              "RelativeDocumentMoniker": "Celikoor_AJOJING\\FormTambahKelompok.cs",
+              "ToolTip": "D:\\Database\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKelompok.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Project\\tahap2_celikoor_Ajojing Kedua\\tahap1_celikoor_Ajojing\\Celikoor_AJOJING\\Celikoor_AJOJING\\FormTambahKelompok.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2024-01-19T01:24:11.021Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

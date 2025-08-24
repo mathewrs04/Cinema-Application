@@ -1,0 +1,50 @@
+D:\Database\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.AssemblyReference.cache
+D:\Database\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CoreCompileInputs.cache
+D:\Database\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.dll
+D:\Database\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.pdb
+D:\Database\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\MySql.Data.dll
+D:\Database\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CopyComplete
+D:\Database\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.dll
+D:\Database\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csprojAssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap1_celikoor_Ajojing\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CopyComplete
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.AssemblyReference.cache
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CoreCompileInputs.cache
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.dll
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.pdb
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.dll
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.pdb
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\MySql.Data.dll
+D:\Database\Project\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.AssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap1_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\tahap3_celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.AssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\tahap3\tahap2_celikoor_Ajojing Kedua\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\bin\Debug\Celikoor_LIB.pdb
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.AssemblyReference.cache
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CoreCompileInputs.cache
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.csproj.CopyComplete
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.dll
+D:\KULIAH\sems 3\datbase\TA\Tahap Akhir\celikoor_Ajojing4\celikoor_Ajojing\Celikoor_AJOJING\Celikoor_LIB\obj\Debug\Celikoor_LIB.pdb
